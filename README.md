@@ -1,0 +1,1 @@
+## NLP From Scratch: Classifying Names with a Character-Level RNN
