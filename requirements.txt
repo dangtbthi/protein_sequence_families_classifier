@@ -1,4 +1,7 @@
 torch
 matplotlib
-
+pandas
+kagglehub
+tensorboard
+tqdm
 -e .

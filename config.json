@@ -1,0 +1,16 @@
+{
+    "data_params": {
+        "kaggle_dataset_name": "googleai/pfam-seed-random-split",
+        "top_families": 50
+    },
+    "model_params": {
+        "input_size": 128,
+        "hidden_size": 256
+    },
+    "trainer": {
+        "epochs": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "max_grad_norm": 3.0
+    }
+}
